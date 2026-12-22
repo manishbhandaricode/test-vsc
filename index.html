@@ -56,7 +56,11 @@
     .badge { display: inline-block; padding: 5px 12px; border-radius: 999px; font-size: 13px; border: 1px solid var(--border); }
     .badge-primary { background: var(--primary); color: var(--primary-text); border-color: var(--primary); font-weight: 600; }
     .badge-success { background: var(--success); color: #091318; border-color: var(--success); font-weight: 700; }
-    .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+    .tabs {
+      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px;
+      scroll-behavior: smooth; scrollbar-width: none; -ms-overflow-style: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
     .btn {
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
       padding: 9px 14px; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;
@@ -386,6 +390,7 @@
       btn.addEventListener("click", () => {
         document.querySelectorAll(".ch-tab").forEach(b => b.setAttribute("aria-selected", "false"));
         btn.setAttribute("aria-selected", "true");
+        btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
         renderChannel(btn.dataset.ch);
       });
     });
@@ -393,6 +398,7 @@
       btn.addEventListener("click", () => {
         document.querySelectorAll(".opt-tab").forEach(b => b.setAttribute("aria-selected", "false"));
         btn.setAttribute("aria-selected", "true");
+        btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
         renderOpt(btn.dataset.opt);
       });
     });
