@@ -1,363 +1,390 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-  <title>Tapas Ruling Atlas by Manish | Senior Advocate Workspace</title>
-  <meta name="description" content="Tapas Ruling Atlas by Manish: high-speed, full-width legal research workspace with top-level filters and scan-first cards for senior advocates.">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f4f7fb">
-
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-
-  <link href="/assets/css/ruilings.css" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zephyrus Studio — Interactive Channel & SEO/AEO/GEO Plan</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #121824;
+      --surface-2: #182030;
+      --border: #263147;
+      --text: #eef2f8;
+      --muted: #98a6bd;
+      --primary: #5b8cff;
+      --primary-text: #ffffff;
+      --success: #2dd4bf;
+      --warning: #fbbf24;
+      --c1: #5b8cff;
+      --c2: #2dd4bf;
+      --c3: #a78bfa;
+      --c4: #fbbf24;
+    }
+    body.light {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --border: #dce3ee;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-text: #ffffff;
+      --success: #0d9488;
+      --warning: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+    .subcard { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .num { font-variant-numeric: tabular-nums; }
+    .muted { color: var(--muted); }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+    .grid { display: grid; gap: 14px; }
+    .g-2 { grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+    .g-3 { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; border: 1px solid var(--border); }
+    .badge-primary { background: var(--primary); color: var(--primary-text); border-color: var(--primary); font-weight: 600; }
+    .badge-success { background: var(--success); color: #091318; border-color: var(--success); font-weight: 700; }
+    .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+    .btn {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      padding: 7px 12px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap;
+    }
+    .btn:hover { border-color: var(--primary); }
+    .mode-btn[data-active="true"],
+    .ch-tab[aria-selected="true"],
+    .opt-tab[aria-selected="true"] {
+      background: var(--primary); color: var(--primary-text); border-color: var(--primary);
+    }
+    h1 { margin: 8px 0 4px; font-size: 22px; }
+    h2 { margin: 0 0 6px; font-size: 17px; }
+    p { margin: 0; font-size: 13px; }
+    ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; }
+    li { margin-bottom: 6px; }
+  </style>
 </head>
-<body class="ruilings-product">
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-  <div class="ambient-motion-layer" aria-hidden="true">
-    <span class="ambient-beam ambient-beam-one"></span>
-    <span class="ambient-beam ambient-beam-two"></span>
-    <span class="ambient-beam ambient-beam-three"></span>
-    <span class="ambient-frame ambient-frame-one"></span>
-    <span class="ambient-frame ambient-frame-two"></span>
-    <span class="ambient-frame ambient-frame-three"></span>
-    <span class="ambient-scan ambient-scan-one"></span>
-    <span class="ambient-scan ambient-scan-two"></span>
-  </div>
-
-  <header class="product-topbar" role="banner">
-    <div class="topbar-inner">
-      <a class="product-brand" href="/" aria-label="Refresh Tapas Ruling Atlas by Manish">
-        <span class="brand-mark" aria-hidden="true">M</span>
-        <span class="brand-text-wrap">
-          <span class="brand-name">Tapas Ruling Atlas by Manish</span>
-          <span class="brand-sub">Senior Advocate Research Workspace</span>
-        </span>
-      </a>
-
-      <div class="topbar-actions">
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-          <span class="theme-toggle-track" aria-hidden="true">
-            <i class="bi bi-sun-fill theme-toggle-icon theme-toggle-icon-light"></i>
-            <i class="bi bi-moon-stars-fill theme-toggle-icon theme-toggle-icon-dark"></i>
-            <span class="theme-toggle-thumb"></span>
-          </span>
-          <span class="theme-toggle-label" id="themeToggleLabel">Light</span>
-        </button>
-        <a class="topbar-link" href="/">
-          <i class="bi bi-arrow-left-short" aria-hidden="true"></i>
-          Main Website
-        </a>
+<body>
+  <div class="wrap">
+    <!-- 1. Header -->
+    <header class="card">
+      <div class="row">
+        <span class="badge badge-primary">ZEPHYRUS STUDIO &middot; INTERACTIVE GROWTH PLAN</span>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <span class="muted" style="font-size:12px;">India &amp; Global B2B AI Services &middot; INR (&#8377;)</span>
+          <button type="button" id="theme-toggle" class="btn">Light / Dark</button>
+          <button type="button" onclick="window.print()" class="btn">Print / PDF</button>
+        </div>
       </div>
-    </div>
-  </header>
+      <h1>Channel-by-Channel Paid Plan + SEO, AEO &amp; GEO Blueprint</h1>
+      <p class="muted">Click any budget tier, paid channel tab, or search optimization tab below to inspect exact allocations, sites to hunt, and keywords.</p>
 
-  <main id="main-content">
-    <section class="product-hero" aria-labelledby="ruilings-heading">
-      <div class="workspace-shell">
-        <div class="hero-motion-layer" aria-hidden="true">
-          <span class="motion-rail motion-rail-one"></span>
-          <span class="motion-rail motion-rail-two"></span>
-          <span class="motion-tile motion-tile-one"></span>
-          <span class="motion-tile motion-tile-two"></span>
-          <span class="motion-tile motion-tile-three"></span>
+      <div class="grid g-3" style="margin-top:16px;">
+        <div class="subcard" style="border-color:var(--success);">
+          <div class="muted" style="font-size:12px;">Recommended Start</div>
+          <div class="num" style="font-size:19px;font-weight:700;color:var(--success);margin-top:2px;">&#8377;25,000 / mo</div>
+          <div class="muted" style="font-size:12px;">+ &#8377;3,600 GST = <strong style="color:var(--text);">&#8377;28,600/mo</strong></div>
         </div>
-        <p class="hero-kicker">Case Law Intelligence</p>
-        <h1 id="ruilings-heading" class="hero-title">Tapas Ruling Atlas by Manish</h1>
-        <p class="hero-subtitle">
-          Top-row filters, high-contrast cards, and decisive summaries designed for high-volume legal scanning.
-        </p>
+        <div class="subcard">
+          <div class="muted" style="font-size:12px;">Stage-2 Scale Test</div>
+          <div class="num" style="font-size:19px;font-weight:700;margin-top:2px;">&#8377;50,000 / mo</div>
+          <div class="muted" style="font-size:12px;">+ &#8377;9,000 GST = <strong style="color:var(--text);">&#8377;59,000/mo</strong></div>
+        </div>
+        <div class="subcard">
+          <div class="muted" style="font-size:12px;">Organic Growth Engine</div>
+          <div class="num" style="font-size:19px;font-weight:700;color:var(--primary);margin-top:2px;">SEO + AEO + GEO</div>
+          <div class="muted" style="font-size:12px;">6 AI bots allowed + 21 free-tool magnets</div>
+        </div>
+      </div>
+    </header>
 
-        <div class="hero-stats" id="heroStats" aria-live="polite">
-          <article class="hero-stat-card">
-            <p class="hero-stat-label">Total Entries</p>
-            <p class="hero-stat-value" id="statTotalEntries">--</p>
-          </article>
-          <article class="hero-stat-card">
-            <p class="hero-stat-label">Categories</p>
-            <p class="hero-stat-value" id="statTotalCategories">--</p>
-          </article>
-          <article class="hero-stat-card">
-            <p class="hero-stat-label">Sub-categories</p>
-            <p class="hero-stat-value" id="statTotalSubCategories">--</p>
-          </article>
-          <article class="hero-stat-card">
-            <p class="hero-stat-label">Courts Covered</p>
-            <p class="hero-stat-value" id="statCourtsCovered">--</p>
-          </article>
+    <!-- 2. Budget Switcher -->
+    <section class="card" style="border-color:var(--primary);">
+      <div class="row" style="border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:14px;">
+        <div>
+          <h2 style="margin:0;">1. Total Budget Allocation</h2>
+          <p class="muted">Compare our <strong>&#8377;25k Lean Start</strong> vs <strong>&#8377;50k Faster Test</strong>.</p>
         </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn mode-btn" data-plan="lean25" data-active="true">&#8377;25,000 / mo (Start)</button>
+          <button type="button" class="btn mode-btn" data-plan="test50" data-active="false">&#8377;50,000 / mo (Stage 2)</button>
+        </div>
+      </div>
+      <div class="grid g-2" style="align-items:center;">
+        <div class="subcard"><div id="donut-alloc"></div></div>
+        <div id="alloc-summary" style="display:flex;flex-direction:column;gap:10px;"></div>
       </div>
     </section>
 
-    <section id="ruilings-catalogue" class="product-workspace" aria-labelledby="workspace-heading">
-      <div class="workspace-shell">
-        <h2 id="workspace-heading" class="sr-only">Ruilings Workspace</h2>
-
-        <div class="filters-toolbar panel-card" aria-label="Filter rulings">
-          <div class="filters-grid">
-            <div class="filter-group filter-group-search">
-              <label for="searchInput">Keyword Search</label>
-              <input type="search" id="searchInput" class="form-control form-control-custom" placeholder="AI + keyword search: e.g. dying declaration admissibility, sec 125 maintenance, res judicata">
-            </div>
-
-            <div class="filter-group">
-              <label for="categoryFilter">Category</label>
-              <select id="categoryFilter" class="form-select form-control-custom">
-                <option value="all">All categories</option>
-              </select>
-            </div>
-
-            <div class="filter-group">
-              <label for="subCategoryFilter">Sub-category</label>
-              <select id="subCategoryFilter" class="form-select form-control-custom">
-                <option value="all">All sub-categories</option>
-              </select>
-            </div>
-
-            <div class="filter-group">
-              <label for="stageFilter">Stage</label>
-              <select id="stageFilter" class="form-select form-control-custom">
-                <option value="all">All stages</option>
-              </select>
-            </div>
-
-            <div class="filter-group">
-              <label for="courtFilter">Court</label>
-              <select id="courtFilter" class="form-select form-control-custom">
-                <option value="all">All courts</option>
-              </select>
-            </div>
-
-            <div class="filter-group">
-              <label for="sortFilter">Sort</label>
-              <select id="sortFilter" class="form-select form-control-custom">
-                <option value="serial-asc">Serial: Low to High</option>
-                <option value="serial-desc">Serial: High to Low</option>
-                <option value="year-desc">Year: Newest First</option>
-                <option value="year-asc">Year: Oldest First</option>
-              </select>
-            </div>
-
-            <div class="filter-group filter-group-action">
-              <label class="filter-label-spacer" aria-hidden="true">Reset</label>
-              <button type="button" id="resetFilters" class="btn reset-btn">
-                <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
-                Reset
-              </button>
-            </div>
-
-            <div class="filter-group filter-group-action">
-              <label class="filter-label-spacer" aria-hidden="true">Add</label>
-              <button type="button" id="openAddRuilingBtn" class="btn reset-btn add-btn" data-bs-toggle="modal" data-bs-target="#addRuilingModal">
-                <i class="bi bi-plus-circle" aria-hidden="true"></i>
-                Add Ruiling
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <section class="results-panel" aria-label="Ruilings results">
-          <div class="results-topbar">
-            <div class="results-status-row">
-              <div id="resultCount" class="ruiling-result-count" aria-live="polite">Loading ruilings...</div>
-              <div id="serverWarmStatus" class="server-warm-status checking" aria-live="polite" role="status">
-                <span class="server-warm-dot" aria-hidden="true"></span>
-                <span id="serverWarmStatusText">Connecting secure server...</span>
-              </div>
-            </div>
-            <div id="activeFilters" class="active-filters" aria-live="polite"></div>
-          </div>
-
-          <div id="cardsGrid" class="cards-grid" aria-live="polite"></div>
-          <nav id="paginationWrap" class="ruiling-pagination-wrap" aria-label="Ruilings pagination"></nav>
-        </section>
+    <!-- 3. Segregated Channel Tabs -->
+    <section class="card">
+      <h2>2. Channel-by-Channel Breakdown (Click Each Medium)</h2>
+      <p class="muted" style="margin-bottom:12px;">Exact budget, why we use it, and exact sites/groups where Zephyrus can hunt clients.</p>
+      <div class="tabs" role="tablist" style="margin-bottom:12px;">
+        <button type="button" class="btn ch-tab" data-ch="google" aria-selected="true">1. Google Search Ads</button>
+        <button type="button" class="btn ch-tab" data-ch="meta" aria-selected="false">2. Meta Ads (IG/FB)</button>
+        <button type="button" class="btn ch-tab" data-ch="dirs" aria-selected="false">3. B2B &amp; AI Directories</button>
+        <button type="button" class="btn ch-tab" data-ch="groups" aria-selected="false">4. Founder Groups</button>
+        <button type="button" class="btn ch-tab" data-ch="other" aria-selected="false">5. Other Channels (LinkedIn / Newsletters)</button>
       </div>
+      <div id="channel-panel" class="subcard" style="display:flex;flex-direction:column;gap:10px;"></div>
     </section>
-  </main>
 
-  <div class="modal fade" id="viewRuilingModal" tabindex="-1" aria-labelledby="viewRuilingModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-scrollable view-ruiling-dialog">
-      <div class="modal-content view-ruiling-content">
-        <div class="modal-header view-modal-header">
-          <div class="view-modal-headings">
-            <p class="view-modal-kicker">Ruiling Detail View</p>
-            <h2 class="modal-title view-modal-title" id="viewRuilingModalLabel">Case Details</h2>
-            <p id="viewRuilingMeta" class="view-modal-meta"></p>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    <!-- 4. SEO, AEO & GEO -->
+    <section class="card" style="border-color:var(--success);">
+      <div class="row" style="margin-bottom:10px;">
+        <div>
+          <h2 style="margin:0;">3. Organic Search Blueprint: SEO, AEO &amp; GEO</h2>
+          <p class="muted">How to get free inbound leads from Google, Featured Snippets, and AI Assistants (ChatGPT, Claude, Perplexity).</p>
         </div>
-
-        <div class="modal-body view-modal-body">
-          <section class="view-block" aria-labelledby="viewVerdictHeading">
-            <h3 id="viewVerdictHeading" class="view-block-title">
-              <i class="bi bi-question-circle" aria-hidden="true"></i>
-              Issue Before Court
-            </h3>
-            <p id="viewRuilingVerdict" class="view-block-text"></p>
-          </section>
-
-          <section class="view-block" aria-labelledby="viewImpactHeading">
-            <h3 id="viewImpactHeading" class="view-block-title">
-              <i class="bi bi-bank2" aria-hidden="true"></i>
-              Holding / Ratio
-            </h3>
-            <p id="viewRuilingImpact" class="view-block-text view-block-text-impact"></p>
-          </section>
-
-          <section class="view-block" aria-labelledby="viewTagsHeading">
-            <h3 id="viewTagsHeading" class="view-block-title">
-              <i class="bi bi-collection" aria-hidden="true"></i>
-              Statutory Anchors
-            </h3>
-            <div id="viewRuilingTags" class="view-tags"></div>
-          </section>
-
-          <section class="view-block" aria-labelledby="viewNotesHeading">
-            <h3 id="viewNotesHeading" class="view-block-title">
-              <i class="bi bi-list-check" aria-hidden="true"></i>
-              Courtroom Use Playbook
-            </h3>
-            <ul id="viewRuilingNotes" class="view-notes"></ul>
-          </section>
-
-          <section class="view-block" aria-labelledby="viewRelatedDetailsHeading">
-            <h3 id="viewRelatedDetailsHeading" class="view-block-title">
-              <i class="bi bi-diagram-3" aria-hidden="true"></i>
-              Counterpoints / Distinctions
-            </h3>
-            <ul id="viewRuilingRelatedDetails" class="view-notes"></ul>
-          </section>
-
-          <section class="view-block" aria-labelledby="viewSourcesHeading">
-            <h3 id="viewSourcesHeading" class="view-block-title">
-              <i class="bi bi-link-45deg" aria-hidden="true"></i>
-              Web References
-            </h3>
-            <div id="viewRuilingSources" class="view-sources"></div>
-          </section>
-
-          <section class="view-block" aria-labelledby="viewProvenanceHeading">
-            <h3 id="viewProvenanceHeading" class="view-block-title">
-              <i class="bi bi-database-check" aria-hidden="true"></i>
-              Data Provenance
-            </h3>
-            <p id="viewRuilingProvenance" class="view-block-text"></p>
-          </section>
-
-          <section class="view-related-wrap" aria-labelledby="viewRelatedHeading">
-            <div class="view-related-head">
-              <h3 id="viewRelatedHeading" class="view-related-title">Companion Authorities</h3>
-              <p id="viewRuilingRelatedHint" class="view-related-hint"></p>
-            </div>
-            <div id="viewRuilingRelatedList" class="view-related-list"></div>
-          </section>
-        </div>
-
-        <div class="modal-footer view-modal-footer">
-          <button type="button" id="editViewRuiling" class="btn mini-action-btn view-btn">Edit Ruiling</button>
-          <button type="button" id="deleteViewRuiling" class="btn mini-action-btn delete-btn">Delete Ruiling</button>
-          <button type="button" id="copyViewCitation" class="btn mini-action-btn">Copy Citation</button>
-          <button type="button" class="btn reset-btn view-close-btn" data-bs-dismiss="modal">Back to Atlas</button>
-        </div>
+        <span class="badge badge-success">&#8377;0 Ad Spend</span>
       </div>
-    </div>
+      <div class="tabs" role="tablist" style="margin-bottom:12px;">
+        <button type="button" class="btn opt-tab" data-opt="seo" aria-selected="true">SEO (Google Ranking)</button>
+        <button type="button" class="btn opt-tab" data-opt="aeo" aria-selected="false">AEO (Direct Answers &amp; Snippets)</button>
+        <button type="button" class="btn opt-tab" data-opt="geo" aria-selected="false">GEO (ChatGPT, Claude &amp; Perplexity)</button>
+      </div>
+      <div id="opt-panel" class="subcard" style="display:flex;flex-direction:column;gap:10px;"></div>
+    </section>
   </div>
 
-  <div class="modal fade" id="addRuilingModal" tabindex="-1" aria-labelledby="addRuilingModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-scrollable">
-      <div class="modal-content add-modal-content">
-        <div class="modal-header">
-          <h2 class="modal-title fs-5" id="addRuilingModalLabel">Add Ruiling</h2>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <p class="add-mode-badge" id="addModeBadge">Add Mode</p>
-          <p class="add-modal-help" id="addModalHelpText">
-            Enter 3 required fields and click <strong>Add Ruiling</strong>. Atlas will process the rest automatically.
-          </p>
-
-          <div class="filter-group mb-3">
-            <label for="newCaseReference">Case Reference / Case Number</label>
-            <textarea id="newCaseReference" class="form-control form-control-custom" rows="3" placeholder="Example: AIR 2024 SC ... - Case Name v. Case Name"></textarea>
-          </div>
-
-          <div class="filter-group mb-3">
-            <label for="newVerdict">Verdict</label>
-            <textarea id="newVerdict" class="form-control form-control-custom" rows="3" placeholder="Short principle / section focus"></textarea>
-          </div>
-
-          <div class="filter-group mb-3">
-            <label for="newImpact">Impact</label>
-            <textarea id="newImpact" class="form-control form-control-custom" rows="5" placeholder="Detailed ratio / practical takeaway"></textarea>
-          </div>
-
-          <details class="add-advanced-wrap mb-3" open>
-            <summary>Optional Advanced Details (Override if needed)</summary>
-            <div class="add-advanced-grid mt-3">
-              <div class="filter-group">
-                <label for="optionalCategory">Category (optional)</label>
-                <input id="optionalCategory" class="form-control form-control-custom" type="text" placeholder="e.g. Evidence Law & Trial Proof">
-              </div>
-              <div class="filter-group">
-                <label for="optionalSubCategory">Sub-category (optional)</label>
-                <input id="optionalSubCategory" class="form-control form-control-custom" type="text" placeholder="e.g. Admissibility & Objection Handling">
-              </div>
-              <div class="filter-group">
-                <label for="optionalStage">Stage (optional)</label>
-                <input id="optionalStage" class="form-control form-control-custom" type="text" placeholder="e.g. Trial / Evidence">
-              </div>
-              <div class="filter-group">
-                <label for="optionalCourt">Court (optional)</label>
-                <input id="optionalCourt" class="form-control form-control-custom" type="text" placeholder="e.g. Supreme Court">
-              </div>
-              <div class="filter-group">
-                <label for="optionalYear">Year (optional)</label>
-                <input id="optionalYear" class="form-control form-control-custom" type="number" min="1900" max="2100" placeholder="e.g. 2001">
-              </div>
-              <div class="filter-group">
-                <label for="optionalStatuteTags">Statute Tags (optional)</label>
-                <textarea id="optionalStatuteTags" class="form-control form-control-custom" rows="2" placeholder="Comma separated tags"></textarea>
-              </div>
-              <div class="filter-group">
-                <label for="optionalAdvocateNotes">Advocate Notes (optional)</label>
-                <textarea id="optionalAdvocateNotes" class="form-control form-control-custom" rows="3" placeholder="One note per line"></textarea>
-              </div>
-              <div class="filter-group">
-                <label for="optionalRelatedDetails">Related Details (optional)</label>
-                <textarea id="optionalRelatedDetails" class="form-control form-control-custom" rows="3" placeholder="One topic per line"></textarea>
-              </div>
-            </div>
-          </details>
-
-          <div class="d-flex flex-wrap gap-2 mb-3">
-            <button type="button" id="submitAddRuiling" class="btn reset-btn">
-              <i class="bi bi-plus-circle" aria-hidden="true"></i>
-              Add Ruiling
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="toast-container position-fixed top-0 end-0 p-3" id="atlasToastContainer"></div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    window.ATLAS_API_BASE = '';
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.body.classList.toggle("light");
+    });
+
+    const PLANS = {
+      lean25: {
+        totalLabel: "₹28,600",
+        subLabel: "incl. 18% GST",
+        slices: [
+          { label: "Google Search Ads", val: 20000, valLabel: "₹20,000 (80%)", color: "var(--c1)" },
+          { label: "Founder Groups / Wkshp", val: 5000, valLabel: "₹5,000 (20%)", color: "var(--c2)" },
+          { label: "18% GST (on Ads)", val: 3600, valLabel: "+ ₹3,600", color: "var(--c4)" }
+        ],
+        summary: [
+          { t: "Google Search Ads — ₹20,000/mo (80%)", d: "Single focused ad channel (~60–120 high-intent clicks/mo). Never split ₹25k across multiple ad networks." },
+          { t: "Founder Groups & Workshops — ₹5,000/mo (20%)", d: "Covers monthly Kolkata/India founder meetup or 2-hr AI workshop snacks/promo to convert attendees." },
+          { t: "Directories, Meta Ads & LinkedIn Ads — ₹0", d: "Use free Clutch/G2/n8n profiles and free LinkedIn product demos. No paid Meta or LinkedIn ads yet." }
+        ]
+      },
+      test50: {
+        totalLabel: "₹59,000",
+        subLabel: "incl. 18% GST",
+        slices: [
+          { label: "Google Search Ads", val: 35000, valLabel: "₹35,000 (70%)", color: "var(--c1)" },
+          { label: "Meta Retargeting", val: 10000, valLabel: "₹10,000 (20%)", color: "var(--c3)" },
+          { label: "Founder Groups / News", val: 5000, valLabel: "₹5,000 (10%)", color: "var(--c2)" },
+          { label: "18% GST (on Ads)", val: 9000, valLabel: "+ ₹9,000", color: "var(--c4)" }
+        ],
+        summary: [
+          { t: "Google Search Ads — ₹35,000/mo (70%)", d: "Clears Google's ₹30k–₹50k Indian B2B floor (~120–230 clicks/mo) for steady optimization." },
+          { t: "Meta Retargeting & Workshops — ₹10,000/mo (20%)", d: "Cheaply follows up with zephyrus.studio visitors (₹5–₹30 CPC) and fills 1-Week AI Workshops." },
+          { t: "Founder Groups / Tech Newsletters — ₹5,000/mo (10%)", d: "Sponsors niche Indian startup/AI digests or local founder sessions." }
+        ]
+      }
+    };
+
+    const CHANNELS = {
+      google: {
+        title: "1. Google Search Ads (Primary Intent Channel)",
+        budget: "₹20,000/mo (Start) → ₹35,000/mo (Stage 2)",
+        why: "Captures businesses actively searching to hire an AI or software partner right now. Highest immediate buying intent.",
+        how: [
+          "Use Exact & Phrase Match keywords only: \"AI workflow automation agency India\", \"custom AI agent development\", \"product design studio India\".",
+          "Add strict Negative Keywords on Day 1: \"free\", \"tutorial\", \"internship\", \"course\", \"jobs\", \"open source\" to block student clicks.",
+          "Send traffic directly to /service or /contact (only after fixing the /contact form bug and pushing staging → main)."
+        ],
+        places: ["Google Search (India Tier-1 Hubs first: Bengaluru, Mumbai, Delhi-NCR, Kolkata, Hyderabad)", "Stage 2+: USA, UK, UAE, Singapore"]
+      },
+      meta: {
+        title: "2. Meta Ads (Instagram & Facebook)",
+        budget: "₹0 (at ₹25k Start) → ₹10,000–₹15,000/mo (at ₹50k+)",
+        why: "Cold Meta ads bring low-intent consumer clicks for B2B AI services, but Meta Retargeting is super cheap (₹5–₹30 CPC) to remind website visitors about us.",
+        how: [
+          "Install Meta Pixel on zephyrus.studio and retarget only people who visited /service, /ai, or /products.",
+          "Run 30–60 sec screen-demo reels of INW Invoices, GearUp, and Zephyrus HQ.",
+          "Use Click-to-WhatsApp / Lead Forms strictly for local 1-Week AI Team Workshops."
+        ],
+        places: ["Instagram Reels & Feed (Retargeting)", "Facebook Feed (Local SME / Workshop promos)"]
+      },
+      dirs: {
+        title: "3. B2B & AI Partner Directories",
+        budget: "₹0 now (Free profiles) · Paid Clutch/GoodFirms only in Stage 3",
+        why: "Buyers actively shortlisting agencies check directories. Paid Clutch contracts cost ₹1.5L–₹5L+/yr and GoodFirms ~₹65k–70k/mo—skip paid slots until you have verified client reviews.",
+        how: [
+          "Create complete, honest profiles linking to zephyrus.studio and your 15 design case studies.",
+          "List your 21 shipped tools (pdf, Zephyrus MD, CareerOS) on AI & SaaS tool directories for free backlinks.",
+          "Collect verified client reviews on Clutch & G2 as you deliver your first 2–3 AI helpers."
+        ],
+        places: [
+          "Agency Directories: Clutch.co, G2.com, GoodFirms.co, DesignRush.com, Sortlist.com",
+          "Automation Partner Lists: n8n Experts, Make.com Partners, Zapier Experts, Clay Experts",
+          "Product Launch & AI Lists: ProductHunt.com, There's An AI For That, Futurepedia"
+        ]
+      },
+      groups: {
+        title: "4. Founder Groups, Communities & Referrals",
+        budget: "₹5,000 / mo (Events / Workshops / Community)",
+        why: "Highest-trust channel for B2B AI services. Founders ask peers: \"Who built your custom AI workflow?\" before ever clicking an ad.",
+        how: [
+          "Offer free 2-hour live AI workflow teardowns or local 1-Week AI Workshops to convert attendees into 2-Week AI Plans.",
+          "Partner with traditional web/marketing agencies (agency-to-agency referrals) who need an AI engineering partner.",
+          "Share real shadow-mode build stories in founder Slack/WhatsApp groups without spamming."
+        ],
+        places: [
+          "Local & India Hubs: Kolkata startup meetups, Hack4Bengal alumni & mentor network, NASSCOM/TiE Kolkata, eChai Ventures",
+          "Founder Networks: YPO / EO chapters, SaaSBoomi, IndieHackers, Pavilion, RevGenius",
+          "Partner Ecosystems: VC/Angel portfolio vendor lists & non-AI design/marketing agencies"
+        ]
+      },
+      other: {
+        title: "5. Other Channels (LinkedIn, Newsletters & YouTube/Podcasts)",
+        budget: "₹0 LinkedIn Ads now · ₹5,000/mo Newsletters (at ₹50k+)",
+        why: "LinkedIn Cold Ads cost ₹1,500–₹8,000+ per lead and need ₹55k+/mo on their own—skip paid LinkedIn until Stage 3 ($35k+ deals). Use free organic LinkedIn for buyer vetting.",
+        how: [
+          "LinkedIn (₹0 Organic): Post weekly 60-sec product demos (HQ, INW Invoices, GearUp) so prospects vetting Sagnik, Amit, Simanti, and Manish see real proof.",
+          "Tech Newsletters: Sponsor niche Indian SaaS/AI email digests once at ₹50k+ budget.",
+          "YouTube / Podcasts: Guest on Indian founder/AI podcasts or sponsor micro-creators with 60-sec workflow demos."
+        ],
+        places: [
+          "LinkedIn (Free founder profiles + company page demos)",
+          "Indian Tech Newsletters (The Ken / Morning Context / indie AI & SaaS Substacks)",
+          "YouTube AI & Automation channels (micro-sponsorships)"
+        ]
+      }
+    };
+
+    const OPT = {
+      seo: {
+        title: "SEO — Ranking zephyrus.studio on Google Search",
+        goal: "Capture high-intent B2B buyers searching for AI workflows, product design, and free tools.",
+        items: [
+          "Fix Technical Blockers First: Push staging → main, fix services-jsonld-offer-names (so Service/Organization/SoftwareApplication JSON-LD matches /service), and fix mobile tap targets (<44px).",
+          "Target AI Service Keywords: \"AI workflow automation agency India\", \"custom AI agent development\", \"human-in-the-loop AI\", \"Claude AI integration partner\", \"GST invoice AI automation\".",
+          "Target Design/Dev Keywords: \"product design studio India\", \"Next.js web development agency\", \"B2B SaaS UI/UX studio\".",
+          "Engineering-as-Marketing: Optimize /products (pdf 20 browser tools, Zephyrus MD, CareerOS) with clean titles/meta so free tools rank and earn natural backlinks."
+        ]
+      },
+      aeo: {
+        title: "AEO — Winning Featured Snippets & Direct Answers",
+        goal: "Make Google's \"People Also Ask\" boxes and AI Overviews pull Zephyrus's exact answers.",
+        items: [
+          "Use the \"Inverted Pyramid\" (Answer-First Format): Put a crisp 2–3 sentence (40–60 word) direct answer at the top of /service, /ai, and /security before elaborating.",
+          "Exact Q&As to Add: \"How long does an AI workflow take to build?\" (2–4 weeks in shadow mode), \"Who owns the code?\" (100% client ownership), \"How do you keep AI safe?\" (Human approval gates + evals).",
+          "Add Valid FAQPage & Service Schema: Ensure JSON-LD matches visible page text 1:1.",
+          "Build Transparent Comparison Tables: Clean Markdown/HTML tables comparing 1-Week Workshop vs 2-Week AI Plan vs 4–12 Week Full Setup."
+        ]
+      },
+      geo: {
+        title: "GEO — Getting Cited by ChatGPT, Claude & Perplexity",
+        goal: "Win \"Share of Model\" so AI assistants recommend Zephyrus Studio when buyers form silent shortlists.",
+        items: [
+          "Already Strong Technical Base: Next.js SSR + robots.ts allowing all 6 AI crawlers (OAI-SearchBot, GPTBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended) + llms.txt (refresh 2026-11-20 date).",
+          "Add Citational Density (+40% AI Visibility): Include concrete numbers, eval metrics, and architecture teardowns (e.g., \"How we built a GST invoice agent with evals & token budgets\").",
+          "80% Off-Site Ecosystem Rule: AI models ignore brands only on their own site. Build consensus on Clutch, G2, GitHub, Product Hunt, Reddit, and Hack4Bengal.",
+          "Track Share of Model & Attribution: Test prompts monthly in ChatGPT/Perplexity/Claude and add \"AI Search / ChatGPT\" to the \"How did you hear about us?\" field on /contact."
+        ]
+      }
+    };
+
+    function renderBudget(planKey) {
+      const p = PLANS[planKey];
+      const total = p.slices.reduce((s, x) => s + x.val, 0);
+      const r = 52, cx = 135, cy = 80, c = 2 * Math.PI * r;
+      let offset = 0;
+      const arcs = p.slices.map(s => {
+        const dash = (s.val / total) * c;
+        const arc = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${s.color}" stroke-width="20" stroke-dasharray="${dash} ${c - dash}" stroke-dashoffset="${-offset}" transform="rotate(-90 ${cx} ${cy})" />`;
+        offset += dash;
+        return arc;
+      }).join("");
+      const legend = p.slices.map((s, i) => `
+        <g transform="translate(10, ${156 + i * 22})">
+          <rect x="0" y="2" width="12" height="12" rx="3" fill="${s.color}" />
+          <text x="18" y="12" fill="var(--text)" font-size="12">${s.label}</text>
+          <text x="250" y="12" text-anchor="end" fill="var(--text)" font-size="12" font-weight="700">${s.valLabel}</text>
+        </g>`).join("");
+      const h = 158 + p.slices.length * 22 + 6;
+      document.getElementById("donut-alloc").innerHTML = `
+        <svg viewBox="0 0 270 ${h}" style="width:100%;height:auto;display:block;">
+          <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--border)" stroke-width="20" />
+          ${arcs}
+          <text x="${cx}" y="${cy - 2}" text-anchor="middle" fill="var(--text)" font-size="18" font-weight="700">${p.totalLabel}</text>
+          <text x="${cx}" y="${cy + 14}" text-anchor="middle" fill="var(--muted)" font-size="12">${p.subLabel}</text>
+          ${legend}
+        </svg>`;
+      document.getElementById("alloc-summary").innerHTML = p.summary.map(x => `
+        <div class="subcard">
+          <strong style="font-size:13px;">${x.t}</strong>
+          <p class="muted" style="margin-top:4px;">${x.d}</p>
+        </div>`).join("");
+    }
+
+    function renderChannel(key) {
+      const c = CHANNELS[key];
+      document.getElementById("channel-panel").innerHTML = `
+        <div class="row" style="border-bottom:1px solid var(--border);padding-bottom:8px;">
+          <strong style="font-size:15px;">${c.title}</strong>
+          <span class="badge mono">${c.budget}</span>
+        </div>
+        <p class="muted"><strong>Why:</strong> ${c.why}</p>
+        <div>
+          <strong style="font-size:13px;">How to Execute:</strong>
+          <ul class="muted">${c.how.map(i => `<li>${i}</li>`).join("")}</ul>
+        </div>
+        <div style="border-top:1px solid var(--border);padding-top:8px;">
+          <strong style="font-size:13px;">Exact Sites / Places to Target:</strong>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;">
+            ${c.places.map(p => `<span class="badge" style="background:var(--surface);">${p}</span>`).join("")}
+          </div>
+        </div>`;
+    }
+
+    function renderOpt(key) {
+      const o = OPT[key];
+      document.getElementById("opt-panel").innerHTML = `
+        <div style="border-bottom:1px solid var(--border);padding-bottom:8px;">
+          <strong style="font-size:15px;">${o.title}</strong>
+          <p class="muted" style="margin-top:4px;"><strong>Goal:</strong> ${o.goal}</p>
+        </div>
+        <ul class="muted">${o.items.map(i => `<li>${i}</li>`).join("")}</ul>`;
+    }
+
+    document.querySelectorAll(".mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mode-btn").forEach(b => b.setAttribute("data-active", "false"));
+        btn.setAttribute("data-active", "true");
+        renderBudget(btn.dataset.plan);
+      });
+    });
+    document.querySelectorAll(".ch-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".ch-tab").forEach(b => b.setAttribute("aria-selected", "false"));
+        btn.setAttribute("aria-selected", "true");
+        renderChannel(btn.dataset.ch);
+      });
+    });
+    document.querySelectorAll(".opt-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".opt-tab").forEach(b => b.setAttribute("aria-selected", "false"));
+        btn.setAttribute("aria-selected", "true");
+        renderOpt(btn.dataset.opt);
+      });
+    });
+
+    renderBudget("lean25");
+    renderChannel("google");
+    renderOpt("seo");
   </script>
-  <script src="/assets/js/ruilings.js"></script>
 </body>
 </html>
