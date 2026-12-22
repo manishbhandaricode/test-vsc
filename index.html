@@ -102,7 +102,7 @@
         <div class="subcard">
           <div class="muted" style="font-size:12px;">Organic Growth Engine</div>
           <div class="num" style="font-size:19px;font-weight:700;color:var(--primary);margin-top:2px;">SEO + AEO + GEO</div>
-          <div class="muted" style="font-size:12px;">6 AI bots allowed + 21 free-tool magnets</div>
+          <div class="muted" style="font-size:12px;">6 AI bots allowed + 21-product catalog (CLAIMFIX-verified)</div>
         </div>
       </div>
     </header>
@@ -155,6 +155,20 @@
       </div>
       <div id="opt-panel" class="subcard" style="display:flex;flex-direction:column;gap:10px;"></div>
     </section>
+
+    <!-- 5. Pre-Launch Blockers (Before Spending Ad ₹) -->
+    <section class="card" style="border-color:var(--warning);">
+      <div class="row" style="margin-bottom:8px;">
+        <h2 style="margin:0;">4. Pre-Launch Blockers (Fix Before Turning On Paid Ads)</h2>
+        <span class="badge" style="border-color:var(--warning);color:var(--warning);font-weight:700;">GATE BEFORE ₹1 SPEND</span>
+      </div>
+      <ul class="muted">
+        <li><strong>Push <code>staging</code> &rarr; <code>main</code>:</strong> Production (<code>zephyrus.studio</code>) is behind <code>staging</code>; ad traffic must land on the updated <code>/service</code> &amp; <code>/contact</code>.</li>
+        <li><strong>Fix <code>/contact</code> &amp; <code>sec-contact-*</code>:</strong> Prevent double-submit (<code>res-double-submit-contact</code>), fix lowercase <code>description</code> honeypot dropping valid leads, add <code>413</code> body cap, strip CR/LF from <code>Name</code> subject, and stop logging PII emails.</li>
+        <li><strong>Fix Mobile Tap Targets (<code>resp-tap-targets-375</code>):</strong> Enlarge <code>footer a.zf-head</code> ("Products", currently <code>64x22px</code> &lt; <code>44px</code>) on <code>/service</code>, <code>/projects</code>, and <code>/contact</code>.</li>
+        <li><strong>Sync SEO/AEO/GEO Metadata:</strong> Align <code>services-jsonld-offer-names</code> (<code>hasOfferCatalog</code>) with <code>/service</code> rows and refresh <code>public/llms.txt</code> date from <code>2026-11-20</code>.</li>
+      </ul>
+    </section>
   </div>
 
   <script>
@@ -200,9 +214,9 @@
         budget: "₹20,000/mo (Start) → ₹35,000/mo (Stage 2)",
         why: "Captures businesses actively searching to hire an AI or software partner right now. Highest immediate buying intent.",
         how: [
-          "Use Exact & Phrase Match keywords only: \"AI workflow automation agency India\", \"custom AI agent development\", \"product design studio India\".",
-          "Add strict Negative Keywords on Day 1: \"free\", \"tutorial\", \"internship\", \"course\", \"jobs\", \"open source\" to block student clicks.",
-          "Send traffic directly to /service or /contact (only after fixing the /contact form bug and pushing staging → main)."
+          "Use Exact & Phrase Match keywords only: \"agent-native engineering\", \"AI agent harness\", \"AI workflow automation agency India\", \"forward-deployed AI engineering\".",
+          "Add strict Negative Keywords on Day 1: \"free\", \"tutorial\", \"internship\", \"course\", \"jobs\", \"open source\", \"AI-backed\", \"prompt template\" to block non-buyer clicks.",
+          "Send traffic directly to /service or /contact (only after clearing all Section 4 Pre-Launch Blockers and pushing staging → main)."
         ],
         places: ["Google Search (India Tier-1 Hubs first: Bengaluru, Mumbai, Delhi-NCR, Kolkata, Hyderabad)", "Stage 2+: USA, UK, UAE, Singapore"]
       },
@@ -222,8 +236,8 @@
         budget: "₹0 now (Free profiles) · Paid Clutch/GoodFirms only in Stage 3",
         why: "Buyers actively shortlisting agencies check directories. Paid Clutch contracts cost ₹1.5L–₹5L+/yr and GoodFirms ~₹65k–70k/mo—skip paid slots until you have verified client reviews.",
         how: [
-          "Create complete, honest profiles linking to zephyrus.studio and your 15 design case studies.",
-          "List your 21 shipped tools (pdf, Zephyrus MD, CareerOS) on AI & SaaS tool directories for free backlinks.",
+          "Create complete, honest CLAIMFIX profiles linking to zephyrus.studio and your 15 design case studies — stating clearly: \"We are a new studio and start small with a 2-week AI plan or 2–4 week first AI helper.\"",
+          "List shipped/production tools (pdf 20 browser tools, Zephyrus MD, CareerOS, Brand OS, INW Invoices) separately from MVP/In-Dev products (Advox, Frontmatter, Clinix, Zephyrus AI) for honest backlinks.",
           "Collect verified client reviews on Clutch & G2 as you deliver your first 2–3 AI helpers."
         ],
         places: [
@@ -267,12 +281,12 @@
     const OPT = {
       seo: {
         title: "SEO — Ranking zephyrus.studio on Google Search",
-        goal: "Capture high-intent B2B buyers searching for AI workflows, product design, and free tools.",
+        goal: "Capture high-intent B2B buyers searching for agent-native engineering, AI agent harnesses, and product design.",
         items: [
-          "Fix Technical Blockers First: Push staging → main, fix services-jsonld-offer-names (so Service/Organization/SoftwareApplication JSON-LD matches /service), and fix mobile tap targets (<44px).",
-          "Target AI Service Keywords: \"AI workflow automation agency India\", \"custom AI agent development\", \"human-in-the-loop AI\", \"Claude AI integration partner\", \"GST invoice AI automation\".",
+          "Fix Technical Blockers First: Push staging → main, fix services-jsonld-offer-names (so hasOfferCatalog matches /service), and fix mobile tap targets (<44px).",
+          "Target AI Service Keywords: \"agent-native engineering\", \"AI agent harness\", \"forward-deployed AI engineering\", \"AI workflow automation agency India\", \"human-in-the-loop AI\", \"GST invoice AI automation\".",
           "Target Design/Dev Keywords: \"product design studio India\", \"Next.js web development agency\", \"B2B SaaS UI/UX studio\".",
-          "Engineering-as-Marketing: Optimize /products (pdf 20 browser tools, Zephyrus MD, CareerOS) with clean titles/meta so free tools rank and earn natural backlinks."
+          "Engineering-as-Marketing: Optimize /products (shipped tools like pdf, Zephyrus MD, CareerOS vs MVP/In-Dev marked honestly per CLAIMFIX) so free tools rank and earn backlinks."
         ]
       },
       aeo: {
@@ -280,19 +294,19 @@
         goal: "Make Google's \"People Also Ask\" boxes and AI Overviews pull Zephyrus's exact answers.",
         items: [
           "Use the \"Inverted Pyramid\" (Answer-First Format): Put a crisp 2–3 sentence (40–60 word) direct answer at the top of /service, /ai, and /security before elaborating.",
-          "Exact Q&As to Add: \"How long does an AI workflow take to build?\" (2–4 weeks in shadow mode), \"Who owns the code?\" (100% client ownership), \"How do you keep AI safe?\" (Human approval gates + evals).",
-          "Add Valid FAQPage & Service Schema: Ensure JSON-LD matches visible page text 1:1.",
-          "Build Transparent Comparison Tables: Clean Markdown/HTML tables comparing 1-Week Workshop vs 2-Week AI Plan vs 4–12 Week Full Setup."
+          "Exact Q&As to Add: \"How long does an AI helper take to build?\" (2–4 weeks, live after passing agreed tests), \"Who owns the code?\" (100% client ownership), \"What is an AI agent harness?\" (guardrails, evals, retries, logging, and token/cost budgets).",
+          "Add Valid FAQPage & Service JSON-LD: Sync hasOfferCatalog with /service (Your AI plan, Your first AI helper, Your full AI setup, We keep it running, Teach your team) so schema matches visible text 1:1.",
+          "Build Transparent Comparison Tables: Clean Markdown/HTML tables comparing Your AI plan (2 weeks) vs Your first AI helper (2–4 weeks) vs Your full AI setup (4–12 weeks)."
         ]
       },
       geo: {
         title: "GEO — Getting Cited by ChatGPT, Claude & Perplexity",
         goal: "Win \"Share of Model\" so AI assistants recommend Zephyrus Studio when buyers form silent shortlists.",
         items: [
-          "Already Strong Technical Base: Next.js SSR + robots.ts allowing all 6 AI crawlers (OAI-SearchBot, GPTBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended) + llms.txt (refresh 2026-11-20 date).",
-          "Add Citational Density (+40% AI Visibility): Include concrete numbers, eval metrics, and architecture teardowns (e.g., \"How we built a GST invoice agent with evals & token budgets\").",
-          "80% Off-Site Ecosystem Rule: AI models ignore brands only on their own site. Build consensus on Clutch, G2, GitHub, Product Hunt, Reddit, and Hack4Bengal.",
-          "Track Share of Model & Attribution: Test prompts monthly in ChatGPT/Perplexity/Claude and add \"AI Search / ChatGPT\" to the \"How did you hear about us?\" field on /contact."
+          "Already Strong Technical Base: Next.js SSR + robots.ts allowing all 6 AI crawlers (OAI-SearchBot, GPTBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended) + llms.txt.",
+          "llms.txt Refresh Checklist: Update 2026-11-20 date to Dec 2026, keep \"we start small\" honesty statement, and use \"agent-native engineering\" (never \"AI-backed\").",
+          "Add Citational Density (+40% AI Visibility): Publish concrete architecture teardowns (e.g., \"How we built a GST invoice agent with evals, approvals & token budgets\").",
+          "80% Off-Site Ecosystem Rule: AI models ignore brands only on their own site. Build consensus on Clutch, G2, GitHub, Product Hunt, Reddit, and Hack4Bengal, and add \"AI Search / ChatGPT\" to /contact."
         ]
       }
     };
