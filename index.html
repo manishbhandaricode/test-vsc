@@ -223,7 +223,10 @@
           "Add strict Negative Keywords on Day 1: \"free\", \"tutorial\", \"internship\", \"course\", \"jobs\", \"open source\", \"AI-backed\", \"prompt template\" to block non-buyer clicks.",
           "Send traffic directly to /service or /contact (only after clearing all Section 4 Pre-Launch Blockers and pushing staging → main)."
         ],
-        places: ["Google Search (India Tier-1 Hubs first: Bengaluru, Mumbai, Delhi-NCR, Kolkata, Hyderabad)", "Stage 2+: USA, UK, UAE, Singapore"]
+      places: [
+          { name: "Google Ads (India & Global)", url: "https://ads.google.com/" },
+          { name: "Google Keyword Planner", url: "https://ads.google.com/home/tools/keyword-planner/" }
+        ]
       },
       meta: {
         title: "2. Meta Ads (Instagram & Facebook)",
@@ -234,7 +237,10 @@
           "Run 30–60 sec screen-demo reels of INW Invoices, GearUp, and Zephyrus HQ.",
           "Use Click-to-WhatsApp / Lead Forms strictly for local 1-Week AI Team Workshops."
         ],
-        places: ["Instagram Reels & Feed (Retargeting)", "Facebook Feed (Local SME / Workshop promos)"]
+        places: [
+          { name: "Meta Ads Manager (IG & FB)", url: "https://adsmanager.facebook.com/" },
+          { name: "Meta Business Suite", url: "https://business.facebook.com/" }
+        ]
       },
       dirs: {
         title: "3. B2B & AI Partner Directories",
@@ -246,9 +252,18 @@
           "Collect verified client reviews on Clutch & G2 as you deliver your first 2–3 AI helpers."
         ],
         places: [
-          "Agency Directories: Clutch.co, G2.com, GoodFirms.co, DesignRush.com, Sortlist.com",
-          "Automation Partner Lists: n8n Experts, Make.com Partners, Zapier Experts, Clay Experts",
-          "Product Launch & AI Lists: ProductHunt.com, There's An AI For That, Futurepedia"
+          { name: "Clutch.co", url: "https://clutch.co/" },
+          { name: "G2.com", url: "https://www.g2.com/" },
+          { name: "GoodFirms", url: "https://www.goodfirms.co/" },
+          { name: "DesignRush", url: "https://www.designrush.com/" },
+          { name: "Sortlist", url: "https://www.sortlist.com/" },
+          { name: "n8n Experts", url: "https://n8n.io/experts/" },
+          { name: "Make.com Partners", url: "https://www.make.com/en/partners-directory" },
+          { name: "Zapier Experts", url: "https://zapier.com/experts" },
+          { name: "Clay Experts", url: "https://www.clay.com/experts" },
+          { name: "Product Hunt", url: "https://www.producthunt.com/" },
+          { name: "There's An AI For That", url: "https://theresanaiforthat.com/" },
+          { name: "Futurepedia", url: "https://www.futurepedia.io/" }
         ]
       },
       groups: {
@@ -261,9 +276,13 @@
           "Share real shadow-mode build stories in founder Slack/WhatsApp groups without spamming."
         ],
         places: [
-          "Local & India Hubs: Kolkata startup meetups, Hack4Bengal alumni & mentor network, NASSCOM/TiE Kolkata, eChai Ventures",
-          "Founder Networks: YPO / EO chapters, SaaSBoomi, IndieHackers, Pavilion, RevGenius",
-          "Partner Ecosystems: VC/Angel portfolio vendor lists & non-AI design/marketing agencies"
+          { name: "Hack4Bengal", url: "https://www.hack4bengal.tech/" },
+          { name: "TiE Kolkata", url: "https://kolkata.tie.org/" },
+          { name: "eChai Ventures", url: "https://echai.ventures/" },
+          { name: "SaaSBoomi", url: "https://saasboomi.org/" },
+          { name: "Indie Hackers", url: "https://www.indiehackers.com/" },
+          { name: "EO (Entrepreneurs' Org)", url: "https://hub.eonetwork.org/" },
+          { name: "YPO", url: "https://www.ypo.org/" }
         ]
       },
       other: {
@@ -276,9 +295,12 @@
           "YouTube / Podcasts: Guest on Indian founder/AI podcasts or sponsor micro-creators with 60-sec workflow demos."
         ],
         places: [
-          "LinkedIn (Free founder profiles + company page demos)",
-          "Indian Tech Newsletters (The Ken / Morning Context / indie AI & SaaS Substacks)",
-          "YouTube AI & Automation channels (micro-sponsorships)"
+          { name: "LinkedIn Campaign Manager", url: "https://www.linkedin.com/campaignmanager/" },
+          { name: "LinkedIn Company Pages", url: "https://www.linkedin.com/" },
+          { name: "The Ken", url: "https://the-ken.com/" },
+          { name: "The Morning Context", url: "https://themorningcontext.com/" },
+          { name: "Substack Tech", url: "https://substack.com/browse/technology" },
+          { name: "YouTube Ads", url: "https://ads.youtube.com/" }
         ]
       }
     };
@@ -362,9 +384,9 @@
           <ul class="muted">${c.how.map(i => `<li>${i}</li>`).join("")}</ul>
         </div>
         <div style="border-top:1px solid var(--border);padding-top:8px;">
-          <strong style="font-size:13px;">Exact Sites / Places to Target:</strong>
+          <strong style="font-size:13px;">Direct Links (Click to Open):</strong>
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;">
-            ${c.places.map(p => `<span class="badge" style="background:var(--surface);">${p}</span>`).join("")}
+            ${c.places.map(p => `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="badge" style="background:var(--surface);color:var(--primary);text-decoration:none;font-weight:600;">${p.name} &#8599;</a>`).join("")}
           </div>
         </div>`;
     }
